@@ -1,0 +1,37 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 76045-04-001 (2).jpg",
+ "version": 1,
+ "trace": "_traces/bbab3d69e881c929.svg",
+ "sheet": {
+  "number": "76045-04-001",
+  "title": "",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 305.4, 431.8],
+ "outlines": {
+  "line": {"rings": 500, "straight": {"n": 4747, "mm": 7514.2}, "curved": {"n": 582, "mm": 746.9}},
+  "text": {"rings": 8, "straight": {"n": 45, "mm": 42.1}, "curved": {"n": 21, "mm": 29.3}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [9.9, 20.5, 38.9, 39.7], "w": 28.9, "h": 19.2, "from": "ring"},
+  {"mm": [11.2, 21.4, 37.6, 31.1], "w": 26.3, "h": 9.7, "from": "ring"}
+ ],
+ "text": {"words": 1, "lines": [{"mm": [117.9, 27.2, 137.3, 31.5], "text": "303/ IJd"}]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 76045-04-001, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 500 rings, 4,747 straight (7,514 mm) / 582 curved (747 mm); text 8 rings, 45 straight (42.1 mm) / 21 curved (29.3 mm)",
+  "- **Closed boxes:** 2",
+  "- **Words (OCR):** 1 in 1 lines: 303/ IJd"
+ ]
+}

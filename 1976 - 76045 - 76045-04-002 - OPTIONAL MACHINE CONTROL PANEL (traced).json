@@ -1,0 +1,64 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 76045-04-002 - OPTIONAL MACHINE CONTROL PANEL.jpg",
+ "version": 1,
+ "trace": "_traces/334a75fe0eac5712.svg",
+ "sheet": {
+  "number": "76045-04-002",
+  "title": "Optional Machine Control Panel",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.2, 0.0, 305.3, 431.8],
+ "outlines": {
+  "line": {"rings": 350, "straight": {"n": 2439, "mm": 3749.2}, "curved": {"n": 268, "mm": 363.5}},
+  "text": {"rings": 335, "straight": {"n": 1898, "mm": 1948.1}, "curved": {"n": 644, "mm": 874.6}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 47,
+  "lines": [
+   {"mm": [56.8, 364.9, 126.5, 369.9], "text": "4 -LINE PRESELECTORS M478A"},
+   {"mm": [57.0, 353.2, 89.0, 358.0], "text": "4-L/c AND GR"},
+   {"mm": [90.7, 353.0, 106.9, 357.8], "text": "METERS"},
+   {"mm": [112.5, 353.0, 138.2, 358.0], "text": "M466 M466M"},
+   {"mm": [57.4, 339.6, 112.3, 344.4], "text": "6 - EQUALIZERS OR FILTERS"},
+   {"mm": [111.8, 280.2, 147.2, 285.0], "text": "JACKFIELD (5 * 24)"},
+   {"mm": [127.6, 261.5, 163.7, 266.3], "text": "MODULES M455"},
+   {"mm": [111.4, 261.7, 125.9, 265.5], "text": "2 - AUX"},
+   {"mm": [111.6, 250.9, 168.6, 255.7], "text": "PFL/CUE AMPLIFIER M453"},
+   {"mm": [111.4, 240.7, 147.5, 245.5], "text": "Monitor PANEL"},
+   {"mm": [111.2, 230.4, 150.1, 235.2], "text": "OSCILLATOR M452"},
+   {"mm": [111.6, 211.2, 193.4, 215.9], "text": "OPTioNAL MACHINE CONTROL PANEL"},
+   {"mm": [64.8, 171.6, 124.6, 176.7], "text": "2 - MASTER Output FADERS"},
+   {"mm": [64.6, 160.4, 79.0, 164.3], "text": "BLANK"},
+   {"mm": [115.3, 148.5, 157.2, 153.3], "text": "MODULES M463m"},
+   {"mm": [64.3, 148.3, 96.1, 153.1], "text": "4-SUB MASTER"},
+   {"mm": [98.5, 148.3, 113.3, 153.1], "text": "GROUP"},
+   {"mm": [64.6, 137.5, 114.9, 141.4], "text": "4-SUB MASTER FADERS"},
+   {"mm": [272.5, 114.6, 285.0, 119.4], "text": "44.5 0"},
+   {"mm": [185.0, 39.9, 196.9, 43.8], "text": "41.5 0"},
+   {"mm": [37.6, 32.0, 45.1, 35.1], "text": "P $ 2"},
+   {"mm": [60.7, 32.0, 68.2, 34.8], "text": "P 5 ]"},
+   {"mm": [16.0, 25.3, 21.8, 28.4], "text": "6 2 4"},
+   {"mm": [36.3, 26.6, 45.8, 29.7], "text": "6 2 5 A"},
+   {"mm": [59.6, 26.1, 69.1, 29.2], "text": "6 2 5 A"},
+   {"mm": [205.8, 21.6, 218.7, 26.4], "text": "3 0 . 2 0"}
+  ]
+ },
+ "dots": [{"c": [79.7, 263.3], "r": 1.2, "lines": 0}, {"c": [65.0, 242.9], "r": 1.1, "lines": 0}, {"c": [50.2, 238.4], "r": 1.1, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 76045-04-002, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 350 rings, 2,439 straight (3,749 mm) / 268 curved (364 mm); text 335 rings, 1,898 straight (1,948 mm) / 644 curved (875 mm)",
+  "- **Dots (junctions):** 3",
+  "- **Words (OCR):** 47 in 26 lines: 4 -LINE PRESELECTORS M478A · 4-L/c AND GR · METERS · M466 M466M · 6 - EQUALIZERS OR FILTERS · JACKFIELD (5 * 24) · MODULES M455 · 2 - AUX · PFL/CUE AMPLIFIER M453 · Monitor PANEL · OSCILLATOR M452 · OPTioNAL MACHINE CONTROL PANEL"
+ ]
+}

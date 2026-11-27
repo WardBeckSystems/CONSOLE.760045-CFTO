@@ -1,0 +1,53 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 76045-04-001 - PFL-CUE AMPLIFIER ONITOR PANEL.jpg",
+ "version": 1,
+ "trace": "_traces/df2f6c2125a70899.svg",
+ "sheet": {
+  "number": "76045-04-001",
+  "title": "Pfl/Cue Amplifier Onitor Panel",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [2.1, 0.0, 305.3, 431.8],
+ "outlines": {
+  "line": {"rings": 378, "straight": {"n": 3676, "mm": 6044.8}, "curved": {"n": 550, "mm": 776.8}},
+  "text": {"rings": 174, "straight": {"n": 1027, "mm": 1037.0}, "curved": {"n": 342, "mm": 460.2}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 25,
+  "lines": [
+   {"mm": [20.9, 267.5, 26.8, 270.4], "text": "PS 2"},
+   {"mm": [21.8, 256.1, 36.1, 259.2], "text": "EMG D C"},
+   {"mm": [34.8, 231.0, 54.0, 234.3], "text": "AUX AUX 2"},
+   {"mm": [96.9, 219.8, 206.0, 224.6], "text": "INSERT JACKFIELD ( 120 Tip-Ring-SLEEVE JACKS)"},
+   {"mm": [39.1, 167.1, 50.5, 170.9], "text": "M455"},
+   {"mm": [0.0, 164.5, 22.7, 169.3], "text": "LIZERS OR"},
+   {"mm": [39.7, 161.7, 50.3, 166.5], "text": "AUx"},
+   {"mm": [0.0, 159.6, 14.0, 163.4], "text": "ILTERS"},
+   {"mm": [34.5, 155.9, 54.6, 160.7], "text": "MODULES"},
+   {"mm": [97.8, 128.0, 152.4, 132.8], "text": "M453 PFLCUE AMPLIFIER"},
+   {"mm": [0.0, 112.7, 30.9, 117.5], "text": "Onitor PANEL"},
+   {"mm": [97.8, 99.7, 134.9, 104.5], "text": "M452 OSCiLLATOR"},
+   {"mm": [4.1, 86.6, 21.4, 89.7], "text": "M0 NiTO R"},
+   {"mm": [47.7, 86.6, 52.9, 89.2], "text": "PFL"},
+   {"mm": [14.2, 54.0, 43.8, 57.8], "text": "BLANK PANEL"}
+  ]
+ },
+ "dots": [{"c": [28.7, 260.1], "r": 1.1, "lines": 0}, {"c": [32.2, 222.3], "r": 1.0, "lines": 0}, {"c": [32.2, 194.4], "r": 1.0, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 76045-04-001, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 378 rings, 3,676 straight (6,045 mm) / 550 curved (777 mm); text 174 rings, 1,027 straight (1,037 mm) / 342 curved (460 mm)",
+  "- **Dots (junctions):** 3",
+  "- **Words (OCR):** 25 in 15 lines: PS 2 · EMG D C · AUX AUX 2 · INSERT JACKFIELD ( 120 Tip-Ring-SLEEVE JACKS) · M455 · LIZERS OR · AUx · ILTERS · MODULES · M453 PFLCUE AMPLIFIER · Onitor PANEL · M452 OSCiLLATOR"
+ ]
+}

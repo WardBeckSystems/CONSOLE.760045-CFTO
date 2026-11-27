@@ -1,0 +1,89 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 76045-02-005 (2).jpg",
+ "version": 1,
+ "trace": "_traces/bf78181c50d21717.svg",
+ "sheet": {
+  "number": "76045-02-005",
+  "title": "",
+  "dtype": "02",
+  "type": "schematic",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, 0.0, 286.1, 431.8],
+ "outlines": {
+  "line": {"rings": 366, "straight": {"n": 2564, "mm": 4797.7}, "curved": {"n": 377, "mm": 557.0}},
+  "text": {"rings": 94, "straight": {"n": 519, "mm": 470.5}, "curved": {"n": 104, "mm": 137.4}}
+ },
+ "centre_lines": {
+  "layers": {
+   "line": {"paths": 842, "straight": {"n": 946, "mm": 2322.8}, "curved": {"n": 27, "mm": 34.0}},
+   "text": {"paths": 355, "straight": {"n": 401, "mm": 236.7}, "curved": {"n": 0, "mm": 0.0}}
+  },
+  "closed_paths": 11,
+  "orientation": {"horizontal": {"n": 310, "mm": 591.0}, "vertical": {"n": 407, "mm": 1462.8}, "diagonal": {"n": 630, "mm": 505.6}},
+  "note": "straight runs by direction (within 5°); curved = runs that fit a circle"
+ },
+ "circles": [
+  {"c": [140.9, 426.4], "r": 3.4, "kind": "arc", "span": 126, "from": ["centre line"], "start": 329},
+  {"c": [182.6, 144.3], "r": 2.2, "kind": "arc", "span": 142, "from": ["centre line"], "start": 4},
+  {"c": [236.1, 119.1], "r": 1.7, "kind": "arc", "span": 127, "from": ["centre line"], "start": 108},
+  {"c": [234.2, 41.7], "r": 1.6, "kind": "arc", "span": 216, "from": ["centre line"], "start": 281},
+  {"c": [34.4, 157.7], "r": 1.2, "kind": "arc", "span": 143, "from": ["centre line"], "start": 128},
+  {"c": [109.1, 19.1], "r": 1.1, "kind": "arc", "span": 180, "from": ["centre line"], "start": 151},
+  {"c": [237.7, 180.1], "r": 1.0, "kind": "arc", "span": 155, "from": ["centre line"], "start": 118},
+  {"c": [125.8, 17.5], "r": 0.9, "kind": "arc", "span": 197, "from": ["centre line"], "start": 329}
+ ],
+ "boxes": [],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "nets": {
+  "groups": 28,
+  "wire_runs": 188,
+  "dotted_junctions": 0,
+  "note": "first pass: horizontal / vertical centre-line runs of 0.8 mm or more, joined end to end; groups under 5 mm left out; components (diagonal or curved ink) separate groups; labels are OCR words within 5 mm of a free end; long straight lines along the frame left out",
+  "list": [
+   {"mm": 174.0, "runs": 2, "ends": 2, "bbox": [285.6, 251.1, 285.9, 425.5], "labels": []},
+   {"mm": 72.6, "runs": 4, "ends": 3, "bbox": [157.4, 27.2, 228.4, 29.6], "labels": []},
+   {"mm": 31.1, "runs": 3, "ends": 3, "bbox": [104.3, 19.2, 130.2, 25.0], "labels": []},
+   {"mm": 26.6, "runs": 5, "ends": 4, "bbox": [26.6, 139.9, 41.9, 149.0], "labels": []},
+   {"mm": 21.8, "runs": 1, "ends": 2, "bbox": [279.8, 383.0, 280.0, 404.8], "labels": []},
+   {"mm": 19.0, "runs": 3, "ends": 2, "bbox": [245.7, 13.2, 250.7, 27.9], "labels": []},
+   {"mm": 18.1, "runs": 1, "ends": 2, "bbox": [61.1, 50.7, 61.1, 68.9], "labels": []},
+   {"mm": 17.9, "runs": 1, "ends": 2, "bbox": [130.4, 27.2, 148.3, 27.2], "labels": []},
+   {"mm": 17.9, "runs": 3, "ends": 3, "bbox": [133.6, 140.3, 146.2, 146.4], "labels": []},
+   {"mm": 17.1, "runs": 2, "ends": 2, "bbox": [235.1, 46.2, 235.1, 63.7], "labels": []},
+   {"mm": 15.5, "runs": 3, "ends": 3, "bbox": [120.5, 12.1, 130.4, 18.4], "labels": []},
+   {"mm": 13.8, "runs": 2, "ends": 2, "bbox": [279.6, 411.1, 280.0, 425.3], "labels": []},
+   {"mm": 12.7, "runs": 2, "ends": 2, "bbox": [152.2, 143.6, 165.4, 143.6], "labels": []},
+   {"mm": 11.9, "runs": 2, "ends": 2, "bbox": [70.0, 89.6, 70.0, 101.9], "labels": []},
+   {"mm": 10.2, "runs": 3, "ends": 3, "bbox": [229.5, 27.6, 236.8, 31.1], "labels": []},
+   {"mm": 9.1, "runs": 1, "ends": 2, "bbox": [182.7, 106.9, 182.7, 115.9], "labels": []},
+   {"mm": 8.6, "runs": 1, "ends": 2, "bbox": [70.0, 102.6, 70.0, 111.2], "labels": []},
+   {"mm": 8.2, "runs": 1, "ends": 2, "bbox": [182.4, 148.5, 182.7, 156.7], "labels": []},
+   {"mm": 7.8, "runs": 1, "ends": 2, "bbox": [285.9, 242.7, 285.9, 250.4], "labels": []},
+   {"mm": 7.6, "runs": 3, "ends": 2, "bbox": [182.7, 116.6, 182.7, 125.0], "labels": []},
+   {"mm": 6.7, "runs": 1, "ends": 2, "bbox": [235.1, 67.8, 235.1, 74.5], "labels": []},
+   {"mm": 6.3, "runs": 2, "ends": 2, "bbox": [44.7, 62.4, 44.9, 69.1], "labels": []},
+   {"mm": 6.3, "runs": 2, "ends": 2, "bbox": [182.7, 130.2, 182.7, 136.9], "labels": []},
+   {"mm": 6.0, "runs": 1, "ends": 2, "bbox": [34.3, 150.5, 34.3, 156.5], "labels": []},
+   {"mm": 5.8, "runs": 2, "ends": 2, "bbox": [140.1, 148.5, 140.1, 154.8], "labels": []},
+   {"mm": 5.6, "runs": 1, "ends": 2, "bbox": [182.7, 93.3, 182.7, 98.9], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [182.7, 71.0, 182.9, 76.4], "labels": []},
+   {"mm": 5.4, "runs": 1, "ends": 2, "bbox": [226.5, 82.5, 231.9, 82.7], "labels": []}
+  ]
+ },
+ "summary": [
+  "- **Sheet:** schematic 76045-02-005, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–286 mm across, 0–432 mm up",
+  "- **Outlines:** line 366 rings, 2,564 straight (4,798 mm) / 377 curved (557 mm); text 94 rings, 519 straight (470 mm) / 104 curved (137 mm)",
+  "- **Centre lines:** 1,197 paths (11 closed); straight 2,560 mm, curved 34.0 mm; horizontal 591 mm, vertical 1,463 mm, diagonal 506 mm",
+  "- **Circles and arcs:** 0 circles, 8 arcs",
+  "- **Wiring (first pass):** 28 connected wire groups from 188 runs"
+ ]
+}

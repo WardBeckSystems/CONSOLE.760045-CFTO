@@ -1,0 +1,44 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 76045-04-002 - ASSIGNMENT MODULES.jpg",
+ "version": 1,
+ "trace": "_traces/3e74dbf0c47c6e7d.svg",
+ "sheet": {
+  "number": "76045-04-002",
+  "title": "Assignment Modules",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1414, 2000],
+  "mm": [305.3, 431.8],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, -0.1, 305.3, 431.8],
+ "outlines": {
+  "line": {"rings": 353, "straight": {"n": 3051, "mm": 4804.3}, "curved": {"n": 290, "mm": 405.6}},
+  "text": {"rings": 96, "straight": {"n": 592, "mm": 619.3}, "curved": {"n": 196, "mm": 260.1}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 10,
+  "lines": [
+   {"mm": [179.0, 353.2, 257.1, 357.5], "text": "28 - ASSIGNMENT MODULES M468M"},
+   {"mm": [199.5, 340.3, 228.6, 344.1], "text": "24 - CHANNEL"},
+   {"mm": [231.9, 340.0, 257.8, 344.4], "text": "EQUALIZERS"},
+   {"mm": [214.6, 160.0, 254.5, 164.3], "text": "28 = INPUT FADERS"},
+   {"mm": [190.9, 148.1, 209.9, 152.4], "text": "CHANNEL"},
+   {"mm": [213.5, 148.1, 255.4, 153.1], "text": "AMPLIFIERS M461M"}
+  ]
+ },
+ "dots": [{"c": [265.7, 237.9], "r": 1.2, "lines": 0}],
+ "summary": [
+  "- **Sheet:** layout 76045-04-002, size B (assumed) 305 × 432 mm, 1414 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–305 mm across, 0–432 mm up",
+  "- **Outlines:** line 353 rings, 3,051 straight (4,804 mm) / 290 curved (406 mm); text 96 rings, 592 straight (619 mm) / 196 curved (260 mm)",
+  "- **Dots (junctions):** 1",
+  "- **Words (OCR):** 10 in 6 lines: 28 - ASSIGNMENT MODULES M468M · 24 - CHANNEL · EQUALIZERS · 28 = INPUT FADERS · CHANNEL · AMPLIFIERS M461M"
+ ]
+}
