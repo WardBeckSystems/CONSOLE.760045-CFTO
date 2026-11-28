@@ -32,7 +32,7 @@ Wiki page: [Job-76045](../../../PAGES/Job-76045.md)
 - **Closed boxes:** 36
 - **Wiring (first pass):** 91 connected wire groups from 507 runs
 
-Every curve, box, word and wire group: [1977 - 76045-02-006 - CR MONITOR #1 SCHEMATIC - DRN ELJ - ISS 1 (traced).json](1977%20-%2076045-02-006%20-%20CR%20MONITOR%20%231%20SCHEMATIC%20-%20DRN%20ELJ%20-%20ISS%201%20%28traced%29.json) (the CAD file: `1977 - 76045-02-006 - CR MONITOR #1 SCHEMATIC - DRN ELJ - ISS 1 (traced).dxf`).
+Every curve, box, word and wire group: [1977 - [DWG 76-045-02-006] - CR MONITOR #1 SCHEMATIC - DRN ELJ - ISS 1 (traced).json](1977%20-%20%5BDWG%2076-045-02-006%5D%20-%20CR%20MONITOR%20%231%20SCHEMATIC%20-%20DRN%20ELJ%20-%20ISS%201%20%28traced%29.json) (the CAD file: `1977 - [DWG 76-045-02-006] - CR MONITOR #1 SCHEMATIC - DRN ELJ - ISS 1 (traced).dxf`).
 
 ## Full text
 
@@ -97,5 +97,5 @@ V
 ## Contents (JSON)
 
 ```json
-{"file":"Consoles/1970-1979/76045 - CFTO/1977 - 76045-02-006 - CR MONITOR #1 SCHEMATIC - DRN ELJ - ISS 1.jpg","sha256":"3c9b8fd8b860f52fc425fc7c0d0291a95441f141559c600c998f9fa42dc453a6","kind":"job","models":["76045"],"year":1977,"pages":1,"order":[{"page":1,"title_block":[{"number":"B 76045-02-006","type":"schematic","title":"CR MONITOR #1 / SCHEMATIC","date":"JAN 77","year":1977,"drawn":"ELJ","checked":"PC","issue":"1"}],"text":["3 8 12","5 {","0o^ 33 0","4","05 0 9","@","8","5 { 1","1 1","3","2 6","86 38 1","0","8","7 L","8 8 3","! 1 8","Ebeie 8 8 #","I","4 0 5"]}],"drawing":{"svg":"_traces/3c9b8fd8b860f52f.svg","viewBox":[2000,1414],"rotate":270,"size":"B","number":"B 76045-02-006","title":"CR MONITOR #1 / SCHEMATIC","dtype":"02","outlines":"see _traces/3c9b8fd8b860f52f.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/3c9b8fd8b860f52f.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
+{"file":"Consoles/1970-1979/76045 - CFTO/1977 - [DWG 76-045-02-006] - CR MONITOR #1 SCHEMATIC - DRN ELJ - ISS 1.jpg","sha256":"3c9b8fd8b860f52fc425fc7c0d0291a95441f141559c600c998f9fa42dc453a6","kind":"job","models":["76045"],"year":1977,"pages":1,"order":[{"page":1,"title_block":[{"number":"B 76045-02-006","type":"schematic","title":"CR MONITOR #1 / SCHEMATIC","date":"JAN 77","year":1977,"drawn":"ELJ","checked":"PC","issue":"1"}],"text":["3 8 12","5 {","0o^ 33 0","4","05 0 9","@","8","5 { 1","1 1","3","2 6","86 38 1","0","8","7 L","8 8 3","! 1 8","Ebeie 8 8 #","I","4 0 5"]}],"drawing":{"svg":"_traces/3c9b8fd8b860f52f.svg","viewBox":[2000,1414],"rotate":270,"size":"B","number":"B 76045-02-006","title":"CR MONITOR #1 / SCHEMATIC","dtype":"02","outlines":"see _traces/3c9b8fd8b860f52f.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")","centre_lines":"see _traces/3c9b8fd8b860f52f.svg.gz (in full in the archive copy of this note and its \"(traced).dxf\")"}}
 ```
