@@ -1,0 +1,43 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 02-003a.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/08b60e49ec723410-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "1"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.4, -0.2, 286.9, 427.7],
+ "outlines": {
+  "line": {"rings": 558, "straight": {"n": 3426, "mm": 5765.4}, "curved": {"n": 438, "mm": 614.4}},
+  "text": {"rings": 136, "straight": {"n": 574, "mm": 467.3}, "curved": {"n": 105, "mm": 132.9}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 4,
+  "lines": [
+   {"mm": [250.2, 149.8, 261.5, 173.6], "text": "51"},
+   {"mm": [71.0, 112.1, 82.3, 130.3], "text": "28"},
+   {"mm": [24.0, 63.9, 32.0, 68.2], "text": "0 N"},
+   {"mm": [27.0, 38.4, 35.6, 48.7], "text": "82"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–287 mm across, 0–428 mm up",
+  "- **Outlines:** line 558 rings, 3,426 straight (5,765 mm) / 438 curved (614 mm); text 136 rings, 574 straight (467 mm) / 105 curved (133 mm)",
+  "- **Words (OCR):** 4 in 4 lines: 51 · 28 · 0 N · 82"
+ ]
+}

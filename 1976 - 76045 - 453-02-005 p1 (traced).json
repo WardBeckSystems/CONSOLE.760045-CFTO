@@ -1,0 +1,62 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - 453-02-005.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/e090dbcb418efe98-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [647, 2000],
+  "mm": [139.7, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "1"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.9, 138.2, 431.4],
+ "outlines": {
+  "line": {"rings": 475, "straight": {"n": 2952, "mm": 6001.6}, "curved": {"n": 390, "mm": 465.7}},
+  "text": {"rings": 29, "straight": {"n": 113, "mm": 99.4}, "curved": {"n": 29, "mm": 37.3}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [9.3, 131.1, 12.1, 135.2], "w": 2.8, "h": 4.1, "from": "ring"},
+  {"mm": [15.3, 131.1, 18.1, 135.2], "w": 2.8, "h": 4.1, "from": "ring"},
+  {"mm": [18.4, 131.1, 21.2, 135.2], "w": 2.8, "h": 4.1, "from": "ring"},
+  {"mm": [15.5, 125.2, 21.2, 130.8], "w": 5.6, "h": 5.6, "from": "ring"},
+  {"mm": [21.6, 125.2, 24.2, 130.8], "w": 2.6, "h": 5.6, "from": "ring"},
+  {"mm": [24.6, 125.2, 27.0, 130.8], "w": 2.4, "h": 5.6, "from": "ring"},
+  {"mm": [9.3, 119.4, 12.1, 125.0], "w": 2.8, "h": 5.6, "from": "ring"},
+  {"mm": [12.3, 119.4, 15.1, 125.0], "w": 2.8, "h": 5.6, "from": "ring"},
+  {"mm": [15.3, 119.4, 21.2, 125.0], "w": 5.8, "h": 5.6, "from": "ring"},
+  {"mm": [21.6, 119.4, 24.4, 125.0], "w": 2.8, "h": 5.6, "from": "ring"},
+  {"mm": [24.6, 119.3, 27.0, 125.0], "w": 2.4, "h": 5.7, "from": "ring"},
+  {"mm": [6.3, 119.4, 9.1, 124.8], "w": 2.8, "h": 5.4, "from": "ring"},
+  {"mm": [9.3, 98.9, 12.1, 119.0], "w": 2.8, "h": 20.1, "from": "ring"},
+  {"mm": [12.3, 98.9, 15.3, 119.0], "w": 3.0, "h": 20.1, "from": "ring"},
+  {"mm": [21.6, 98.9, 24.4, 119.0], "w": 2.8, "h": 20.1, "from": "ring"},
+  {"mm": [24.6, 98.9, 27.0, 119.0], "w": 2.4, "h": 20.1, "from": "ring"},
+  {"mm": [15.3, 73.4, 27.0, 98.5], "w": 11.7, "h": 25.0, "from": "ring"},
+  {"mm": [3.0, 52.5, 7.8, 73.0], "w": 4.7, "h": 20.5, "from": "ring"},
+  {"mm": [8.0, 52.5, 10.6, 73.0], "w": 2.6, "h": 20.5, "from": "ring"},
+  {"mm": [13.8, 52.5, 16.4, 73.0], "w": 2.6, "h": 20.5, "from": "ring"},
+  {"mm": [16.6, 52.5, 19.0, 73.0], "w": 2.4, "h": 20.5, "from": "ring"},
+  {"mm": [19.2, 1.5, 27.4, 73.0], "w": 8.2, "h": 71.5, "from": "ring"},
+  {"mm": [7.9, 1.5, 19.0, 52.0], "w": 11.1, "h": 50.5, "from": "ring"},
+  {"mm": [3.9, 47.1, 6.7, 50.3], "w": 2.8, "h": 3.2, "from": "ring"},
+  {"mm": [3.0, 6.7, 7.8, 45.1], "w": 4.7, "h": 38.4, "from": "ring"},
+  {"mm": [3.2, 1.5, 7.8, 6.3], "w": 4.5, "h": 4.7, "from": "ring"}
+ ],
+ "text": {"words": 0, "lines": [], "note": "no OCR words typed in (the sheet was read turned, or no words were found)"},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 140 × 432 mm, 647 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–138 mm across, 1–431 mm up",
+  "- **Outlines:** line 475 rings, 2,952 straight (6,002 mm) / 390 curved (466 mm); text 29 rings, 113 straight (99.4 mm) / 29 curved (37.3 mm)",
+  "- **Closed boxes:** 26"
+ ]
+}

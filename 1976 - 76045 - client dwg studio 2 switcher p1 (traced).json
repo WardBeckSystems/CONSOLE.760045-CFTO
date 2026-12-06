@@ -1,0 +1,53 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - client dwg studio 2 switcher.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/2f5659b84da01e96-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1201, 2000],
+  "mm": [259.3, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "1"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 4.7, 259.3, 431.9],
+ "outlines": {
+  "line": {"rings": 736, "straight": {"n": 7584, "mm": 9249.4}, "curved": {"n": 1598, "mm": 2130.9}},
+  "text": {"rings": 297, "straight": {"n": 1880, "mm": 1798.0}, "curved": {"n": 544, "mm": 705.7}}
+ },
+ "circles": [
+  {"c": [224.3, 346.6], "r": 3.0, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [201.3, 94.5], "r": 1.2, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [
+  {"mm": [175.5, 187.6, 183.5, 205.1], "w": 8.0, "h": 17.5, "from": "ring"},
+  {"mm": [158.5, 16.4, 162.1, 20.7], "w": 3.7, "h": 4.3, "from": "ring"}
+ ],
+ "text": {
+  "words": 5,
+  "lines": [
+   {"mm": [50.1, 151.1, 64.6, 173.4], "text": "Vi"},
+   {"mm": [229.1, 124.6, 240.3, 133.2], "text": "2 3"},
+   {"mm": [136.4, 108.0, 150.5, 121.9], "text": "2k2"},
+   {"mm": [198.6, 111.4, 211.6, 121.7], "text": "13 /"},
+   {"mm": [235.1, 75.3, 240.1, 90.2], "text": "11"}
+  ]
+ },
+ "dots": [{"c": [222.3, 182.6], "r": 1.2, "lines": 0}, {"c": [160.4, 61.2], "r": 0.7, "lines": 0}],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 259 × 432 mm, 1201 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–259 mm across, 5–432 mm up",
+  "- **Outlines:** line 736 rings, 7,584 straight (9,249 mm) / 1,598 curved (2,131 mm); text 297 rings, 1,880 straight (1,798 mm) / 544 curved (706 mm)",
+  "- **Circles and arcs:** 2 circles, 0 arcs; largest r 3.0 @ (224.3, 346.6), r 1.2 @ (201.3, 94.5)",
+  "- **Closed boxes:** 2",
+  "- **Dots (junctions):** 2",
+  "- **Words (OCR):** 5 in 5 lines: Vi · 2 3 · 2k2 · 13 / · 11"
+ ]
+}

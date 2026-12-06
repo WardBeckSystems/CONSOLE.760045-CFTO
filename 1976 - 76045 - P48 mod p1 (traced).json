@@ -1,0 +1,40 @@
+{
+ "drawing": "Consoles/1970-1979/76045 - CFTO/1976 - 76045 - P48 mod.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/24f0d05bb97759a9-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1415, 2000],
+  "mm": [305.5, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "1"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 287.6, 431.9],
+ "outlines": {
+  "line": {"rings": 540, "straight": {"n": 2870, "mm": 3464.2}, "curved": {"n": 426, "mm": 545.9}},
+  "text": {"rings": 61, "straight": {"n": 306, "mm": 273.7}, "curved": {"n": 81, "mm": 98.6}}
+ },
+ "circles": [
+  {"c": [249.3, 423.8], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [24.8, 420.9], "r": 3.5, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [137.2, 422.5], "r": 3.4, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [],
+ "text": {"words": 2, "lines": [{"mm": [169.7, 79.7, 179.4, 91.7], "text": "I2"}, {"mm": [68.7, 24.2, 82.3, 39.8], "text": "286"}]},
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 306 × 432 mm, 1415 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–288 mm across, 0–432 mm up",
+  "- **Outlines:** line 540 rings, 2,870 straight (3,464 mm) / 426 curved (546 mm); text 61 rings, 306 straight (274 mm) / 81 curved (98.6 mm)",
+  "- **Circles and arcs:** 3 circles, 0 arcs; largest r 3.5 @ (249.3, 423.8), r 3.5 @ (24.8, 420.9), r 3.4 @ (137.2, 422.5)",
+  "- **Words (OCR):** 2 in 2 lines: I2 · 286"
+ ]
+}
